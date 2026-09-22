@@ -1,4 +1,4 @@
-# OpenAuto Dash - Build Instructions
+# JMC Car - Build Instructions
 
 ## Quick Start (Android Studio)
 

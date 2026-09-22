@@ -16,5 +16,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "OpenAutoDash"
+rootProject.name = "JMC Car"
 include(":app")
