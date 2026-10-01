@@ -39,4 +39,5 @@
     <string name="reverse_picture_hint_rom">The car app shows the camera and JMC Car draws over it.</string>
     <string name="reverse_picture_hint_own">Experimental: JMC Car shows the camera itself. If no picture comes, the car app\'s is back within seconds.</string>
     <string name="reverse_picture_denied">JMC Car needs the camera permission for this.</string>
+    <string name="reverse_picture_failed">JMC Car couldn\'t get the camera: this is the car app\'s picture</string>
 </resources>

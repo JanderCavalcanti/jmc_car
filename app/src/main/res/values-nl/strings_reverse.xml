@@ -38,4 +38,5 @@
     <string name="reverse_picture_hint_rom">De auto-app toont de camera en JMC Car tekent eroverheen.</string>
     <string name="reverse_picture_hint_own">Experimenteel: JMC Car toont de camera zelf. Komt er geen beeld, dan is dat van de auto-app binnen enkele seconden terug.</string>
     <string name="reverse_picture_denied">JMC Car heeft hiervoor cameratoegang nodig.</string>
+    <string name="reverse_picture_failed">JMC Car kreeg de camera niet: beeld van de auto-app</string>
 </resources>
