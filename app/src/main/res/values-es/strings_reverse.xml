@@ -32,4 +32,10 @@
     <string name="reverse_near_stop">Para</string>
     <string name="reverse_near_close">Cerca</string>
     <string name="reverse_near_far">Algo detrás</string>
+    <string name="reverse_picture_title">Imagen de la cámara</string>
+    <string name="reverse_picture_rom">App del coche</string>
+    <string name="reverse_picture_own">JMC Car</string>
+    <string name="reverse_picture_hint_rom">La app del coche muestra la cámara y JMC Car dibuja encima.</string>
+    <string name="reverse_picture_hint_own">Experimental: JMC Car muestra la cámara por sí mismo. Si no llega imagen, la de la app del coche vuelve en segundos.</string>
+    <string name="reverse_picture_denied">JMC Car necesita el permiso de cámara para esto.</string>
 </resources>
