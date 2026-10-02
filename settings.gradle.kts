@@ -17,4 +17,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "JMC Car"
-include(":app", ":companion", ":link")
+include(":app", ":companion", ":link", ":display")
