@@ -2,7 +2,7 @@
 
 Last updated: 2026-10-08
 
-This policy covers the Google Play editions of **JMC Car** (the car launcher, package `com.openauto.dash`) and **JMC Car Companion** (the phone app, package `com.openauto.dash.companion`). The GitHub editions behave the same, with one difference noted at the end.
+This policy covers the Google Play editions of **JMC Car** (the car launcher, package `br.com.jmctecnologia.jmccar.play`) and **JMC Car Companion** (the phone app, package `br.com.jmctecnologia.jmccar.companion`). The GitHub editions behave the same, with one difference noted at the end.
 
 ## The short version
 
