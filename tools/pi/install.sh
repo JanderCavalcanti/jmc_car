@@ -83,6 +83,9 @@ else
   echo "pairing: $(/opt/jmccar-display/bin/jmccar-display --config "$CONFIG_DIR" --print-pairing)"
 fi
 
+# Where the map the display draws itself keeps its tiles (in memory on a read-only card: see README.md).
+mkdir -p /var/cache/jmccar-display/tiles
+
 echo "== services"
 sed "s|@CONFIG_DIR@|$CONFIG_DIR|" "$HERE/jmccar-display.service" > /etc/systemd/system/jmccar-display.service
 install -m 644 "$HERE/jmccar-display.avahi.service" /etc/avahi/services/jmccar-display.service
