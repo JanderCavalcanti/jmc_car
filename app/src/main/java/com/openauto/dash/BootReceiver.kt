@@ -20,6 +20,8 @@ class BootReceiver : BroadcastReceiver() {
         if (!isDefaultHome(context)) return
         DebugLog.note(context, "boot: JMC Car is the default Home, taking the screen")
         EmbeddedApp.bootedUp(context.applicationContext)
+        // A QF unit then starts JMC Car itself from the next boot on.
+        UnitLauncher.start(context)
     }
 
     private fun isDefaultHome(context: Context): Boolean {
