@@ -307,4 +307,6 @@
         <item quantity="one">%d im Stil von JMC Car</item>
         <item quantity="other">%d im Stil von JMC Car</item>
     </plurals>
+    <string name="settings_beta_updates">Beta-Updates</string>
+    <string name="settings_beta_updates_detail">Neue Versionen, sobald sie gebaut sind, vor allen anderen</string>
 </resources>
