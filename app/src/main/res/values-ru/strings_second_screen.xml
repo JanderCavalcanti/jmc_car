@@ -123,4 +123,7 @@
     <string name="second_screen_pi_no_signal">Нет сигнала от JMC Car</string>
     <string name="second_screen_pi_connected">Подключено</string>
     <string name="second_screen_pi_scan">Отсканируйте приложением JMC Car на телефоне</string>
+    <string name="second_screen_board_full">Полный экран</string>
+    <string name="second_screen_board_in_use">Эти страницы сейчас на экране.</string>
+    <string name="second_screen_board_not_in_use">Сейчас не используется: эти страницы появятся, когда вы переключитесь на этот режим.</string>
 </resources>
