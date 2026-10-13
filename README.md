@@ -40,7 +40,7 @@ JMC Car is free, with no ads. If it makes your drives nicer, a coffee on Ko-fi k
 - **Hands-free**: spoken alerts, steering-wheel buttons, volume that follows speed
 - **Share and automate**: share a dashboard and its look as a QR code or a short code; Tasker and similar apps can drive JMC Car and react to the car ([automation](docs/automation.md))
 - **Second screen** (experimental): a Raspberry Pi drives a second monitor in the car
-- **9 languages**, day and night themes, updates from GitHub Releases on a stable or a beta channel
+- **10 languages**, day and night themes, updates from GitHub Releases on a stable or a beta channel
 - **Root is optional**: extra features appear only when the unit allows them ([what needs what](https://github.com/JanderCavalcanti/jmc_car/wiki/Root-and-PMPatch3))
 
 ## Two editions
