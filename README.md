@@ -24,9 +24,9 @@ Android Studio com JDK 17 a 21, depois `./gradlew assembleGithubDebug`.
 
 ## Origem e licença
 
-O JMC Car parte do JMC Car, de Alexandre Leblanc, na última versão publicada sob a GNU GPL v3 (commit `fed7d976`, ver [ORIGEM.md](ORIGEM.md)).
+O JMC Car parte de um projeto de código aberto de Alexandre Leblanc, na última versão publicada sob a GNU GPL v3 (commit `fed7d976`, ver [ORIGEM.md](ORIGEM.md)).
 
-Copyright (C) 2026 Alexandre Leblanc (deviloufr-ai), para o código original.
+Copyright (C) 2026 Alexandre Leblanc, para o código original.
 Modificações do JMC Car: Jander Cavalcanti.
 
 Este programa é software livre: você pode redistribuí-lo e/ou modificá-lo sob os termos da GNU General Public License, versão 3 ou (a seu critério) qualquer versão posterior, publicada pela Free Software Foundation. É distribuído SEM NENHUMA GARANTIA; veja o texto completo em [LICENSE](LICENSE).

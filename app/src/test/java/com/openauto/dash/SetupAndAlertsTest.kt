@@ -40,6 +40,12 @@ class SetupAndAlertsTest {
         assertEquals(mapOf("x" to mapOf("a" to "ok")), SetupBackup.decode(text))
     }
 
+    @Test
+    fun aSetupSavedBeforeTheRenameIsStillRead() {
+        val text = """{"old_setup":1,"prefs":{"x":{"a":{"t":"s","v":"ok"}}}}"""
+        assertEquals(mapOf("x" to mapOf("a" to "ok")), SetupBackup.decode(text))
+    }
+
     // --- The bar's coolant limits ------------------------------------------------------------
 
     @Test
