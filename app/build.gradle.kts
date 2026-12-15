@@ -32,8 +32,10 @@ android {
     defaultConfig {
         // Its own package: installs beside the official JMC Car (com.openauto.dash)
         // instead of replacing it, and its updater never takes JMC Car's APKs.
-        // The code keeps the com.openauto.dash namespace.
-        applicationId = "com.jmc.launcher"
+        // The code keeps the com.openauto.dash namespace. Package = the project's
+        // domain, jmccar.jmctecnologia.com.br, reversed (was com.jmc.launcher
+        // until 15/12/2026: a different package, so it installs as a new app).
+        applicationId = "br.com.jmctecnologia.jmccar"
         minSdk = 29
         targetSdk = 36
         // Version is driven by CI (the Actions run number) so each build is
@@ -43,7 +45,7 @@ android {
 
         // Where the in-app updater looks for new releases.
         buildConfigField("String", "GITHUB_OWNER", "\"JanderCavalcanti\"")
-        buildConfigField("String", "GITHUB_REPO", "\"jmc_launcher\"")
+        buildConfigField("String", "GITHUB_REPO", "\"jmc_car\"")
         // Google sign-in (OAuth client "TVs and limited input devices"). Kept out
         // of the repository: read from ~/.gradle/gradle.properties on the build
         // machine; empty means the build has no Google sign-in.

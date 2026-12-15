@@ -23,7 +23,7 @@ import java.net.URLEncoder
 import java.security.MessageDigest
 
 /*
- * jmc_launcher: the driver's Google account, used for one thing only: keeping
+ * jmc_car: the driver's Google account, used for one thing only: keeping
  * the setup ([SetupBackup]'s JSON) in one file of their Google Drive
  * (scope drive.file: the app sees only the files it made; the device flow
  * refuses drive.appdata), so it comes back on another unit
@@ -206,7 +206,7 @@ internal object GoogleAccount {
         val id = findFile(context, token)
         val status = if (id == null) {
             val boundary = "jmc" + System.nanoTime()
-            val meta = JSONObject().put("name", FILE_NAME).put("description", "jmc_launcher: configuração salva pelo launcher").toString()
+            val meta = JSONObject().put("name", FILE_NAME).put("description", "jmc_car: configuração salva pelo launcher").toString()
             val body = "--$boundary\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n$meta\r\n" +
                 "--$boundary\r\nContent-Type: application/json\r\n\r\n$text\r\n--$boundary--\r\n"
             val (s, resp) = request("POST", "$DRIVE_UPLOAD?uploadType=multipart&fields=id", token, body, "multipart/related; boundary=$boundary")
@@ -228,7 +228,7 @@ internal object GoogleAccount {
         val token = accessToken(context)
         val boundary = "jmc" + System.nanoTime()
         val meta = JSONObject().put("name", name).put("mimeType", "text/plain")
-            .put("description", "JMCAR: registro do tbox para análise").toString()
+            .put("description", "JMC Car: registro do tbox para análise").toString()
         val body = "--$boundary\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n$meta\r\n" +
             "--$boundary\r\nContent-Type: text/plain; charset=UTF-8\r\n\r\n$text\r\n--$boundary--\r\n"
         val (status, _) = request("POST", "$DRIVE_UPLOAD?uploadType=multipart&fields=id", token, body, "multipart/related; boundary=$boundary")

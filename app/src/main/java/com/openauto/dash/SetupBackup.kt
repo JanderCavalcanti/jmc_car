@@ -138,7 +138,11 @@ internal object SetupBackup {
     /** The preferences in a setup file; throws when it is not one. */
     internal fun decode(text: String): Map<String, Map<String, Any?>> {
         val root = JSONObject(text)
-        require(root.optInt("jmccar_setup", 0) in 1..FORMAT) { "not a JMC Car setup" }
+        // Files saved before the rename carry the format under the old project's
+        // "<name>_setup" key: still read, so a saved setup is never lost.
+        val formatKey = root.keys().asSequence().firstOrNull { it == "jmccar_setup" }
+            ?: root.keys().asSequence().firstOrNull { it.endsWith("_setup") }
+        require(formatKey != null && root.optInt(formatKey, 0) in 1..FORMAT) { "not a JMC Car setup" }
         val prefs = root.getJSONObject("prefs")
         return prefs.keys().asSequence().associateWith { name ->
             val o = prefs.getJSONObject(name)

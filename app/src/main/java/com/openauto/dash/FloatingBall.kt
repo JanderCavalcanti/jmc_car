@@ -35,17 +35,17 @@ import kotlinx.coroutines.withContext
 import kotlin.math.hypot
 
 /*
- * jmc_launcher: JMCAR's own floating button, over every app.
+ * jmc_car: JMC Car's own floating button, over every app.
  *
  * The tbox's firmware has one (com.sd.ball, Settings > Display > Floating
- * button), but with JMCAR as the Home app part of it is dead: its Recents and
+ * button), but with JMC Car as the Home app part of it is dead: its Recents and
  * its split screen go to the Launcher3 that came with the unit (its quickstep
  * recents, its "com.android.launcher3" checks), and its "clear memory" kills
- * every app outside a fixed list, JMCAR included. So JMCAR draws its own.
+ * every app outside a fixed list, JMC Car included. So JMC Car draws its own.
  *
  * It rides on the accessibility service ([SplitAccessibilityService]): always
- * on, brought back by Android if JMCAR's process goes, and allowed to draw over
- * every app. A tap opens the menu beside it: Back, Home, Recents (JMCAR's own
+ * on, brought back by Android if JMC Car's process goes, and allowed to draw over
+ * every app. A tap opens the menu beside it: Back, Home, Recents (JMC Car's own
  * screen, [RecentsActivity]), split screen, mute, clear memory, then the first
  * app shortcuts of the bottom bar ([BarDock]). Dragged, it goes to the nearest
  * side and stays where it was left.
@@ -267,7 +267,7 @@ internal object FloatingBall {
         return list
     }
 
-    /** JMCAR's dashboard, as the unit's own Home key opens it. */
+    /** JMC Car's dashboard, as the unit's own Home key opens it. */
     private fun goHome(context: Context) {
         val home = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME)
             .setPackage(context.packageName)
@@ -442,7 +442,7 @@ internal object BallSplit {
 }
 
 /**
- * The tasks Android keeps, newest first, every app's: JMCAR is signed with the
+ * The tasks Android keeps, newest first, every app's: JMC Car is signed with the
  * unit's platform key, so REAL_GET_TASKS is granted and the list is not only
  * its own. For the Recents screen and the split.
  */
@@ -476,7 +476,7 @@ internal object RecentTasks {
         }
     }
 
-    /** The Home apps (JMCAR, the firmware's fallback ones): never in Recents nor the split. */
+    /** The Home apps (JMC Car, the firmware's fallback ones): never in Recents nor the split. */
     fun homePackages(context: Context): Set<String> {
         val home = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME)
         val found = runCatching {
@@ -508,10 +508,10 @@ internal object RecentTasks {
 
 /**
  * The floating button's "clear memory". The firmware's own (com.sd.ball)
- * kills every process outside a fixed list, JMCAR among them, and with it the
+ * kills every process outside a fixed list, JMC Car among them, and with it the
  * accessibility service, the OBD link and the music tile. This one only
  * closes the apps the driver opened on the main screen, as Recents' "Close
- * all" does, and leaves alone JMCAR, the Home apps, the map inside the
+ * all" does, and leaves alone JMC Car, the Home apps, the map inside the
  * dashboard (its own display) and the app playing music right now.
  */
 internal object MemoryCleaner {

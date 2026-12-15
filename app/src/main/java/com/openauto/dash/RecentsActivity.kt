@@ -48,9 +48,9 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 /**
- * jmc_launcher: the Recents screen of the floating button ([FloatingBall]).
+ * jmc_car: the Recents screen of the floating button ([FloatingBall]).
  * Android 13's own Recents is the Launcher3 that came with the tbox (its
- * quickstep), gone since JMCAR is the Home app, so the system's Recents key
+ * quickstep), gone since JMC Car is the Home app, so the system's Recents key
  * and the firmware's button both do nothing. This one lists the apps used
  * lately: a tap brings one back, the cross closes it, "Close all" closes all
  * but the map inside the dashboard. A tap beside the cards goes back.

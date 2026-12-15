@@ -189,7 +189,7 @@ internal object SteeringWheelStore {
     /** How long a pressed button stays lit on the map. */
     private const val LIT_MS = 700L
 
-    /** Whether the wheel buttons are offered at all (Settings, Driving). JMCAR: the tbox has no MCU or CAN box to read them. */
+    /** Whether the wheel buttons are offered at all (Settings, Driving). JMC Car: the tbox has no MCU or CAN box to read them. */
     val AVAILABLE = false
 
     private var appContext: Context? = null

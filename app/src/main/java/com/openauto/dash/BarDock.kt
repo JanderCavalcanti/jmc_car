@@ -28,7 +28,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 
 /*
- * JMCAR's app shortcuts live in the bottom bar, between the dashboards'
+ * JMC Car's app shortcuts live in the bottom bar, between the dashboards'
  * position and the OBD pill, instead of a launch bar tile across the bottom
  * of the dashboard: the tiles above (Google Maps first) get that row.
  * A layout's launch bar tile is taken out as it loads ([Jmcar.dockToBar]),

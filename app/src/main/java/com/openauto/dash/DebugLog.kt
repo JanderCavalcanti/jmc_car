@@ -169,7 +169,7 @@ object DebugLog {
         PhoneLink.sendLog("Unit log ${SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.US).format(Date())}", report(context))
 
     /**
-     * Saves the report on the unit itself, in Download/JMCAR, to copy to
+     * Saves the report on the unit itself, in Download/JMC Car, to copy to
      * a USB stick or read with a file manager; the file's name, or null when
      * it could not be written.
      */
@@ -181,7 +181,7 @@ object DebugLog {
                 val values = android.content.ContentValues().apply {
                     put(android.provider.MediaStore.MediaColumns.DISPLAY_NAME, name)
                     put(android.provider.MediaStore.MediaColumns.MIME_TYPE, "text/plain")
-                    put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, "${android.os.Environment.DIRECTORY_DOWNLOADS}/JMCAR")
+                    put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, "${android.os.Environment.DIRECTORY_DOWNLOADS}/JMC Car")
                 }
                 val resolver = context.contentResolver
                 val uri = resolver.insert(android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI, values) ?: error("no file")
@@ -192,15 +192,15 @@ object DebugLog {
     }
 
     /**
-     * jmc_launcher: sends the report to the driver's Google Drive (the account
-     * signed in for the setup backup), as a new text file "JMCAR-log-<date>.txt",
+     * jmc_car: sends the report to the driver's Google Drive (the account
+     * signed in for the setup backup), as a new text file "JMC-Car-log-<date>.txt",
      * for the developer to read without a phone app or a USB stick. Its name,
      * or the failure.
      */
     suspend fun sendToDrive(context: Context): Result<String> {
         val text = report(context)
         return withContext(Dispatchers.IO) {
-            val name = "JMCAR-log-${SimpleDateFormat("yyyy-MM-dd-HH-mm", Locale.US).format(Date())}.txt"
+            val name = "JMC-Car-log-${SimpleDateFormat("yyyy-MM-dd-HH-mm", Locale.US).format(Date())}.txt"
             GoogleAccount.uploadText(context, name, text).map { name }
         }
     }

@@ -124,7 +124,7 @@ object ObdScanRules {
 
     /** The report as tab-separated text: PID, name, value, unit, whether the tiles read it, raw reply. */
     fun report(state: ScanState, name: (ScanPid) -> String): String = buildString {
-        append("# JMCAR OBD scan ").append(SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date(state.at))).append('\n')
+        append("# JMC Car OBD scan ").append(SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date(state.at))).append('\n')
         state.protocol?.let { append("# protocol ").append(it).append('\n') }
         state.adapterVolts?.let { append("# adapter volts ").append(it).append('\n') }
         append("pid\tname\tvalue\tunit\tjmcar_reads\treply\n")
