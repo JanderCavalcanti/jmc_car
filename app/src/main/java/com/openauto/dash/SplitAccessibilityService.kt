@@ -67,7 +67,7 @@ class SplitAccessibilityService : AccessibilityService() {
         } == true
         Log.d(TAG, "connected")
         updateOverlayForSplit()
-        // jmc_launcher: JMCAR's own floating button rides on this service.
+        // jmc_car: JMCAR's own floating button rides on this service.
         FloatingBall.attach(this)
         if (Edition.full) {
             wazeWatch?.cancel()

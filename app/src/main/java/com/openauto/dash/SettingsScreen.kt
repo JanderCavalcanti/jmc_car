@@ -899,7 +899,7 @@ private fun DashboardPane(m: TopBarModel, theme: ThemeState) {
     MomentsRow(m.onMoments)
 }
 
-/** jmc_launcher: JMCAR's floating button over every app ([FloatingBall]), on or off. */
+/** jmc_car: JMCAR's floating button over every app ([FloatingBall]), on or off. */
 @Composable
 private fun FloatingBallSetting() {
     val context = LocalContext.current
@@ -1527,7 +1527,7 @@ private fun MoreWithGithubRow() {
 // JMCAR asks for no donations: the original author's Ko-fi link is gone, and the
 // panels that showed it stay hidden while this is empty.
 internal const val KOFI_URL = ""
-private const val PROJECT_URL = "https://github.com/JanderCavalcanti/jmc_launcher"
+private const val PROJECT_URL = "https://github.com/JanderCavalcanti/jmc_car"
 /** A Google Play listing, the package name appended (the Play edition's own, and the companion's). */
 internal const val PLAY_LISTING = "https://play.google.com/store/apps/details?id="
 
@@ -1936,7 +1936,7 @@ private fun SaveLogRow() {
 }
 
 /**
- * jmc_launcher: sends the unit's log to the Google Drive of the account signed
+ * jmc_car: sends the unit's log to the Google Drive of the account signed
  * in under Google account, where the developer reads it ([DebugLog.sendToDrive]).
  */
 @Composable

@@ -95,4 +95,4 @@ internal object Overpass {
 }
 
 /** How JMC Car names itself to OpenStreetMap's servers, as their usage policy asks. */
-internal const val OVERPASS_AGENT = "jmc_launcher/1.0 (https://github.com/JanderCavalcanti/jmc_launcher)"
+internal const val OVERPASS_AGENT = "jmc_car/1.0 (https://github.com/JanderCavalcanti/jmc_car)"

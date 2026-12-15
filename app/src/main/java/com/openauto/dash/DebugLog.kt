@@ -192,7 +192,7 @@ object DebugLog {
     }
 
     /**
-     * jmc_launcher: sends the report to the driver's Google Drive (the account
+     * jmc_car: sends the report to the driver's Google Drive (the account
      * signed in for the setup backup), as a new text file "JMCAR-log-<date>.txt",
      * for the developer to read without a phone app or a USB stick. Its name,
      * or the failure.

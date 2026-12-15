@@ -4,9 +4,9 @@ Launcher para a central do carro (tbox Carlinkit CPC200, Android 13, tela 1280x7
 
 ## Baixar
 
-**[Última versão (releases)](https://github.com/JanderCavalcanti/jmc_launcher/releases/latest)**
+**[Última versão (releases)](https://github.com/JanderCavalcanti/jmc_car/releases/latest)**
 
-Todas as versões, com as novidades de cada uma: [releases do JMCAR](https://github.com/JanderCavalcanti/jmc_launcher/releases).
+Todas as versões, com as novidades de cada uma: [releases do JMCAR](https://github.com/JanderCavalcanti/jmc_car/releases).
 
 Depois de instalado, o JMCAR procura sozinho as novas versões publicadas aqui e oferece a atualização na própria tela (Configurações > Sobre).
 

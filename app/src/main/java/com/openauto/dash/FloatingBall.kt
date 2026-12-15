@@ -35,7 +35,7 @@ import kotlinx.coroutines.withContext
 import kotlin.math.hypot
 
 /*
- * jmc_launcher: JMCAR's own floating button, over every app.
+ * jmc_car: JMCAR's own floating button, over every app.
  *
  * The tbox's firmware has one (com.sd.ball, Settings > Display > Floating
  * button), but with JMCAR as the Home app part of it is dead: its Recents and
