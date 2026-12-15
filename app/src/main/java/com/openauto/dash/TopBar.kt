@@ -270,7 +270,7 @@ internal fun StandardTopBar(m: TopBarModel) {
                     PagePositionChip(Modifier.padding(start = 10.dp))
                 }
 
-                // JMCAR: the app shortcuts, between the dashboards' position and the OBD pill.
+                // JMC Car: the app shortcuts, between the dashboards' position and the OBD pill.
                 // The tbox's screen (about 860 dp) counts as narrow here: the shortcuts show there too.
                 if (Jmcar.DOCK_IN_BAR) BarDockRow(Modifier.weight(if (narrow) 1.2f else 1.6f))
 
@@ -576,7 +576,7 @@ private fun SegmentBar(label: String, fraction: Float, hot: Boolean, value: Stri
  */
 @Composable
 internal fun LayoutPicker(m: TopBarModel, anchor: @Composable (open: () -> Unit) -> Unit) {
-    // JMCAR: one layout only, so the bar has no Layout button (Jmcar.kt).
+    // JMC Car: one layout only, so the bar has no Layout button (Jmcar.kt).
     if (!Jmcar.LAYOUT_MENU) return
     var open by remember { mutableStateOf(false) }
     // Switching layout reloads every page: parked only, like arranging.
@@ -584,8 +584,8 @@ internal fun LayoutPicker(m: TopBarModel, anchor: @Composable (open: () -> Unit)
     Box {
         anchor { lock.whenParked { open = true } }
         DashMenu(open, onDismiss = { open = false }) {
-            // JMCAR: the Maps dock is not offered. On the Carlinkit tbox the system keeps Maps
-            // full screen and Home brought it back over the launcher, with no way back to JMCAR.
+            // JMC Car: the Maps dock is not offered. On the Carlinkit tbox the system keeps Maps
+            // full screen and Home brought it back over the launcher, with no way back to JMC Car.
             val layouts = listOf(DashLayout.GRID)
             layouts.forEach { l ->
                 DashMenuItem(

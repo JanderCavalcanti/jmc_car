@@ -19,7 +19,7 @@
     <string name="jmc_about_author">Jander Cavalcanti</string>
     <string name="jmc_about_github">Projeto no GitHub</string>
     <string name="jmc_ai_key_steps">1. No celular, abra aistudio.google.com/apikey (QR ao lado) e entre com sua conta Google.\n2. Toque em Create API key (Criar chave) e copie.\n3. Cole ou digite a chave abaixo e toque em Testar. É grátis.</string>
-    <string name="jmc_integrations_detail">As chaves dos serviços que o JMCAR usa, como o Gemini</string>
+    <string name="jmc_integrations_detail">As chaves dos serviços que o JMC Car usa, como o Gemini</string>
     <string name="jmc_log_drive_title">Enviar o registro ao Google Drive</string>
     <string name="jmc_log_drive_detail">O registro do tbox, como arquivo de texto no seu Drive, para analisar um problema</string>
     <string name="jmc_log_drive_signin">Entre na conta Google primeiro (Configurações, Conta Google)</string>
@@ -32,7 +32,7 @@
     <string name="jmc_ball_home">Início</string>
     <string name="jmc_ball_recents">Recentes</string>
     <string name="jmc_ball_split">Dividir</string>
-    <string name="jmc_ball_split_no_shell">A tela dividida precisa do acesso de sistema do JMCAR (root ou o ADB do tbox)</string>
+    <string name="jmc_ball_split_no_shell">A tela dividida precisa do acesso de sistema do JMC Car (root ou o ADB do tbox)</string>
     <string name="jmc_ball_split_need_app">Abra um app primeiro: ele fica à esquerda e o último usado vai ao lado</string>
     <string name="jmc_ball_split_need_two">Tela dividida: abra outro app antes, para ter dois lado a lado</string>
     <string name="jmc_ball_split_failed">O sistema recusou a tela dividida</string>

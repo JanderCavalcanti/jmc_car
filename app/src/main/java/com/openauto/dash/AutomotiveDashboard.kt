@@ -735,7 +735,7 @@ fun AutomotiveDashboard(inSplitMode: Boolean = false) {
     // only offered from the system dialog (Build icon), never run unasked.
 
     /**
-     * What JMCAR makes of any layout put on the pages (a template, a look, an
+     * What JMC Car makes of any layout put on the pages (a template, a look, an
      * edit), as it does when they load: the map tile is the Google Maps one when
      * Maps may live in a tile, and the shortcuts sit in the bottom bar. Without
      * it, choosing a template brought the built-in map back until the next start.
@@ -1175,7 +1175,7 @@ fun AutomotiveDashboard(inSplitMode: Boolean = false) {
     val onLaunchApp: (String) -> Unit = { pkg ->
         if (AppLauncher.launch(context, pkg)) showAllApps = false
     }
-    // The bar's app shortcuts (JMCAR) open apps the same way and show their icons.
+    // The bar's app shortcuts (JMC Car) open apps the same way and show their icons.
     SideEffect { BarDock.launch = onLaunchApp }
     LaunchedEffect(appsByPackage) { BarDock.apps = appsByPackage }
 

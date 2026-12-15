@@ -586,7 +586,7 @@ private fun DiagnosticsPane(open: (Deep) -> Unit) {
     SettingsSection(stringResource(R.string.settings_section_diagnostics))
     SettingsRow(Icons.Filled.Bluetooth, stringResource(R.string.settings_obd_title), obdSummary()) { open(Deep.OBD) }
     SettingsRow(Icons.Filled.AutoAwesome, stringResource(R.string.ai_title), stringResource(R.string.settings_ai_detail)) { open(Deep.AI) }
-    // JMCAR: the integrations (the Gemini key) here too, beside the mechanic that needs them.
+    // JMC Car: the integrations (the Gemini key) here too, beside the mechanic that needs them.
     SettingsRow(Icons.Filled.Key, stringResource(R.string.api_keys_title), stringResource(R.string.jmc_integrations_detail)) { open(Deep.API_KEYS) }
     SettingsRow(Icons.Filled.Checklist, stringResource(R.string.scan_title), stringResource(R.string.scan_settings_detail)) { open(Deep.OBD_SCAN) }
     SettingsRow(Icons.Filled.Calculate, stringResource(R.string.mine_title), stringResource(R.string.mine_settings_detail)) { open(Deep.MY_READINGS) }
@@ -899,7 +899,7 @@ private fun DashboardPane(m: TopBarModel, theme: ThemeState) {
     MomentsRow(m.onMoments)
 }
 
-/** jmc_car: JMCAR's floating button over every app ([FloatingBall]), on or off. */
+/** jmc_car: JMC Car's floating button over every app ([FloatingBall]), on or off. */
 @Composable
 private fun FloatingBallSetting() {
     val context = LocalContext.current
@@ -1524,14 +1524,14 @@ private fun MoreWithGithubRow() {
     if (help) WikiHelpDialog(WikiPage.ROOT_PMPATCH) { help = false }
 }
 
-// JMCAR asks for no donations: the original author's Ko-fi link is gone, and the
+// JMC Car asks for no donations: the original author's Ko-fi link is gone, and the
 // panels that showed it stay hidden while this is empty.
 internal const val KOFI_URL = ""
 private const val PROJECT_URL = "https://github.com/JanderCavalcanti/jmc_car"
 /** A Google Play listing, the package name appended (the Play edition's own, and the companion's). */
 internal const val PLAY_LISTING = "https://play.google.com/store/apps/details?id="
 
-/** JMCAR's About: the maintainer, the project's GitHub, the version and the update check. */
+/** JMC Car's About: the maintainer, the project's GitHub, the version and the update check. */
 @Composable
 private fun AboutSheet(m: TopBarModel, onDismiss: () -> Unit) {
     SettingsSheet(title = stringResource(R.string.settings_section_about), onDismiss = onDismiss, actions = {}) {
@@ -1542,7 +1542,7 @@ private fun AboutSheet(m: TopBarModel, onDismiss: () -> Unit) {
 @Composable
 private fun AboutBody(m: TopBarModel) {
     val context = LocalContext.current
-    // JMCAR: only who maintains it and where the project lives, with the version and the update check.
+    // JMC Car: only who maintains it and where the project lives, with the version and the update check.
     Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(horizontal = 12.dp)) {
         Box(Modifier.size(64.dp).clip(DashShape.Medium)) {
             Image(painterResource(R.drawable.ic_launcher_background), null, Modifier.fillMaxSize())

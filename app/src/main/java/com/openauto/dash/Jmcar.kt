@@ -3,7 +3,7 @@ package com.openauto.dash
 import android.content.Context
 
 /*
- * JMCAR runs on the Carlinkit tbox (CPC200, Android 13), plugged into the car's
+ * JMC Car runs on the Carlinkit tbox (CPC200, Android 13), plugged into the car's
  * own screen. It is not a Chinese head unit: no FM tuner, no reversing-camera
  * input, no MCU for the steering-wheel buttons, no CAN box, no TPMS app, and the
  * system keeps other apps full screen (it refuses app windows over the launcher
@@ -19,8 +19,8 @@ internal object Jmcar {
     /**
      * The map tile shows the real Google Maps, running inside it
      * ([BuiltinKind.MAPS_INSIDE], see [EmbeddedApp]), wherever Android grants
-     * JMCAR the system permissions that takes: on the tbox, whose firmware is
-     * signed with the public AOSP platform key, JMCAR is signed with it too.
+     * JMC Car the system permissions that takes: on the tbox, whose firmware is
+     * signed with the public AOSP platform key, JMC Car is signed with it too.
      * Elsewhere, or if the permissions go, the tile is the MapLibre map again.
      * Applied to every layout as it is loaded, so a saved layout keeps one map
      * tile whichever way it goes.

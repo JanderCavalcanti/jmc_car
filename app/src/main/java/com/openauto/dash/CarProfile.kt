@@ -288,7 +288,7 @@ data class CarProfile(
                 fuelPrice = o.optDouble("fuel_price", PRESET.fuelPrice).takeIf { !it.isNaN() } ?: PRESET.fuelPrice,
                 ethanolPrice = o.optDouble("ethanol_price", 0.0).takeIf { !it.isNaN() } ?: 0.0,
                 ethanolNow = o.optBoolean("ethanol_now"),
-                // A profile saved before JMCAR had euros by default: reais in Brazil.
+                // A profile saved before JMC Car had euros by default: reais in Brazil.
                 currency = o.optString("currency").ifBlank { PRESET.currency }.let { if (it == "€" && inBrazil()) "R$" else it },
                 source = enum("source", SpecSource.entries.toTypedArray(), SpecSource.USER),
                 updatedAt = o.optLong("updated_at")

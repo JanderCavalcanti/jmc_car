@@ -466,7 +466,7 @@ fun OpenAutoDashTheme(content: @Composable () -> Unit) {
     // The driving type scale (DashType.kt): nothing under 14 sp, labels at 16 sp.
     // The skin's corners for every stock dialog and menu (SkinChrome).
     // The driver's units reach every tile and pop-up from here (Units).
-    // JMCAR: text 10 % smaller than the system's, so Portuguese labels fit the
+    // JMC Car: text 10 % smaller than the system's, so Portuguese labels fit the
     // 1280x720 / 238 dpi head unit. The skins' tiles size their text against
     // fontScale themselves (fixedSp), so the dashboard looks the same.
     val density = LocalDensity.current

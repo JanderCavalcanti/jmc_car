@@ -34,7 +34,7 @@ import java.util.Locale
 import kotlin.math.roundToInt
 
 /*
- * JMCAR's fuel prices tile: the prices the driver typed, not a feed. The
+ * JMC Car's fuel prices tile: the prices the driver typed, not a feed. The
  * original read the French government's open data (and Tankerkönig in
  * Germany), which has nothing for Brazil. Here the tile shows the price of
  * the car's fuel and, for a flex car, petrol and ethanol side by side with

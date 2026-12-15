@@ -321,7 +321,7 @@ object FuelPriceRepo {
 
     /** Fetches when the list is stale, the car has moved or the grade changed; cheap to call often. */
     suspend fun refresh(lat: Double, lng: Double, grade: FuelGrade, force: Boolean = false) {
-        // JMCAR: France and Germany only, nothing in Brazil; the prices are typed (JmcarFuel.kt).
+        // JMC Car: France and Germany only, nothing in Brazil; the prices are typed (JmcarFuel.kt).
         if (DemoMode.isOn || !Jmcar.STATION_FEED) return
         val now = System.currentTimeMillis()
         val moved = abs(lat - lastLat) > MOVE_DEG || abs(lng - lastLng) > MOVE_DEG
